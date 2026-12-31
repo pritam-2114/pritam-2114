@@ -24,3 +24,7 @@ I wanted to drag files from the dock straight into WhatsApp. I added that to [Op
 ![Languages across my public repositories, including forks](https://raw.githubusercontent.com/pritam-2114/pritam-2114/profile-cards/languages.svg)
 
 <sub>[Updated every six hours](https://github.com/pritam-2114/pritam-2114/actions/workflows/profile.yml) from GitHub’s contribution calendar and public repositories.</sub>
+
+---
+
+![Profile views](https://komarev.com/ghpvc/?username=pritam-2114&label=Profile+views&style=flat-square&color=347967)
