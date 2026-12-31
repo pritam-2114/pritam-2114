@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="252" viewBox="0 0 1080 252" role="img" aria-labelledby="title desc">
+  <title id="title">Pritam</title>
+  <desc id="desc">Windows desktop tools and device integration. A desktop dock and a phone connected by a dotted path.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".25"><stop stop-color="#0a1425"/><stop offset="1" stop-color="#152953"/></linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#62e7df"/><stop offset=".5" stop-color="#4578f7"/><stop offset="1" stop-color="#634ace"/></linearGradient>
+    <linearGradient id="pane" x2=".65" y2="1"><stop stop-color="#284772"/><stop offset="1" stop-color="#101c3a"/></linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#94b6f3" opacity=".22"/></pattern>
+    <clipPath id="screen"><rect x="636" y="47" width="275" height="158" rx="14"/></clipPath>
+  </defs>
+  <rect width="1080" height="252" rx="22" fill="url(#night)"/>
+  <rect x="552" y="5" width="515" height="240" fill="url(#dots)"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <path d="M51 58h34" stroke="#60e4db" stroke-width="3"/>
+    <text x="100" y="63" fill="#88ede6" font-size="15" font-weight="600" letter-spacing="3">DESKTOP ENGINEERING</text>
+    <text x="47" y="146" fill="#f5f8ff" font-size="82" font-weight="700" letter-spacing="-3">Pritam</text>
+    <text x="51" y="194" fill="#c1d2ec" font-size="23">Windows tools &amp; device integration</text>
+  </g>
+  <g clip-path="url(#screen)">
+    <rect x="636" y="47" width="275" height="158" fill="url(#pane)"/>
+    <path d="M622 190C758 191 752 45 937 71V235H616Z" fill="url(#wave)"/>
+    <path d="M621 202C765 215 776 57 943 107V228H620Z" fill="#203884" opacity=".74"/>
+    <path d="M622 218C785 198 796 111 935 132V224H620Z" fill="#122659" opacity=".84"/>
+    <path d="M636 70H911" stroke="#93c5ff" opacity=".35"/>
+    <g fill="#b6d1fa"><circle cx="651" cy="59" r="3"/><circle cx="662" cy="59" r="3"/><circle cx="673" cy="59" r="3"/></g>
+    <rect x="750" y="53" width="47" height="11" rx="5.5" fill="#080e20"/>
+    <rect x="683" y="155" width="174" height="39" rx="13" fill="#c6dbff" fill-opacity=".19" stroke="#c3dcff" stroke-opacity=".55"/>
+    <rect x="693" y="164" width="21" height="21" rx="6" fill="#85dcff"/>
+    <rect x="722" y="160" width="25" height="25" rx="7" fill="#b4a1ff"/>
+    <rect x="755" y="150" width="35" height="35" rx="10" fill="#66f0d8"/>
+    <path d="m768 159 11 9-11 8Z" fill="#064458"/>
+    <rect x="798" y="160" width="25" height="25" rx="7" fill="#ffd08c"/>
+    <rect x="830" y="166" width="18" height="19" rx="5" fill="#62aaff"/>
+  </g>
+  <rect x="636" y="47" width="275" height="158" rx="14" fill="none" stroke="#9abcef" stroke-width="1.5"/>
+  <rect x="881" y="83" width="86" height="152" rx="19" fill="#0c1732" stroke="#bddeff" stroke-width="2"/>
+  <rect x="888" y="90" width="72" height="138" rx="14" fill="url(#wave)"/>
+  <rect x="909" y="95" width="30" height="8" rx="4" fill="#091226"/>
+  <path d="M951 177C971 177 1009 176 1009 133V85Q1009 58 983 58H928" fill="none" stroke="#6fe4dc" stroke-width="2" stroke-dasharray="4 7"/>
+  <circle cx="928" cy="58" r="4" fill="#6fe4dc"/>
+  <g fill="none" stroke="#f2ffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M907 149h32l-8-8M939 161h-32l8 8"/>
+    <path d="M912 220h24"/>
+  </g>
+</svg>
