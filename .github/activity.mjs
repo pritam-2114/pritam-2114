@@ -137,6 +137,7 @@ function languageChart({languages, bytes:total}) {
 
 function card({days, stars, recent, repos}, today) {
   const {total,current,longest,last,bestEnd} = streaks(days, today);
+  const duration = n => n + (n === 1 ? ' day' : ' days');
   const green='#86d6ae', peach='#ffb482', blue='#99c7ff', muted='#b0bcc9', white='#f0f5fa';
   const text=(x,y,value,size=15,color=white,weight=400,align='start') =>
     `<text x="${x}" y="${y}" fill="${color}" font-size="${size}" font-weight="${weight}" text-anchor="${align}">${value}</text>`;
@@ -155,7 +156,7 @@ function card({days, stars, recent, repos}, today) {
     return `<rect x="${23+i*18}" y="332" width="14" height="14" rx="3" fill="${color}"/>`;
   }).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="546" height="388" viewBox="0 0 546 388" role="img">
-  <title>${total} contributions, current streak ${current} days, longest streak ${longest} days</title>
+  <title>${total} contributions, current streak ${duration(current)}, longest streak ${duration(longest)}</title>
   <g font-family="Segoe UI, Arial, sans-serif">
     <rect x="1" y="1" width="544" height="169" rx="14" fill="#161b22" stroke="#343e49"/>
     ${text(23,34,'Past 365 days',17,green,600)}

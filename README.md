@@ -17,10 +17,10 @@ I added a [shared clipboard](https://github.com/pritam-2114/iPhone-Connect/blob/
 
 I wanted to drag files from the dock straight into WhatsApp. I added that to [OpenDock](https://github.com/leemadov/OpenDock), then spent a while tweaking [how the icons move](https://github.com/pritam-2114/GlassDock/blob/desktop/src/DockMotion.cs) under the mouse.
 
-## Project stats
+## GitHub stats
 
-[GlassDock](https://github.com/pritam-2114/GlassDock/tree/0dadd1c) passed 104 desktop checks. [iPhone Connect](https://github.com/pritam-2114/iPhone-Connect/tree/661fa98) passed 76 layout checks.
+![My GitHub activity and daily contribution streaks](https://raw.githubusercontent.com/pritam-2114/pritam-2114/profile-cards/activity.svg)
 
-![C# 88.6%, Python 6.5%, PowerShell 4.0%, other 0.8%](assets/project-stats.svg)
+![Languages across my public repositories, including forks](https://raw.githubusercontent.com/pritam-2114/pritam-2114/profile-cards/languages.svg)
 
-<sub>Code by language across both forks, including the original projects.</sub>
+<sub>[Updated every six hours](https://github.com/pritam-2114/pritam-2114/actions/workflows/profile.yml) from GitHub’s contribution calendar and public repositories.</sub>
