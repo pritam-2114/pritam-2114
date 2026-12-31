@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="86" height="34" viewBox="0 0 86 34">
+<svg xmlns="http://www.w3.org/2000/svg" width="65" height="28" viewBox="0 0 65 28">
   <title>Java</title>
-  <rect width="86" height="34" rx="5" fill="#b64425"/>
-  <g fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round"><path d="M12 16h12l-2 6h-8Z M24 17q6-1 1 4M11 25q7 2 14 0 M17 13c-7-5 6-5 1-10M21 13q-3-2 2-5"/></g>
-  <text x="55.5" y="21.4" text-anchor="middle" fill="white" font-family="Segoe UI,Arial,sans-serif" font-size="12.5" letter-spacing=".85" font-weight="700">JAVA</text>
+  <rect x=".5" y=".5" width="64" height="27" rx="7" fill="#21262d" stroke="#3d444d"/>
+  <circle cx="13" cy="14" r="4" fill="#F19A83"/>
+  <text x="24" y="18.6" font-family="Segoe UI,Arial,sans-serif" font-weight="500" font-size="13.5" fill="#f0f3f6">Java</text>
 </svg>
