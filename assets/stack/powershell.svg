@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="112" height="28" viewBox="0 0 112 28">
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="34" viewBox="0 0 156 34">
   <title>PowerShell</title>
-  <rect x=".5" y=".5" width="111" height="27" rx="7" fill="#21262d" stroke="#3d444d"/>
-  <circle cx="13" cy="14" r="4" fill="#81B5E6"/>
-  <text x="24" y="18.6" font-family="Segoe UI,Arial,sans-serif" font-weight="500" font-size="13.5" fill="#f0f3f6">PowerShell</text>
+  <rect width="156" height="34" rx="5" fill="#175eb0"/>
+  <path d="M12 8h17l-3 17H9Z" fill="white"/><path d="m15 12 5 4-7 5m6 0h5" fill="none" stroke="#175eb0" stroke-width="2"/>
+  <text x="90.5" y="21.4" text-anchor="middle" fill="white" font-family="Segoe UI,Arial,sans-serif" font-size="12.5" letter-spacing=".85" font-weight="700">POWERSHELL</text>
 </svg>
