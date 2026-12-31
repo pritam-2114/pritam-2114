@@ -1,12 +1,32 @@
-![Pritam — Windows desktop tools and device integration](assets/workbench.svg)
+![Pritam Dev — Windows tools and device integration](assets/workbench.svg)
 
-I build Windows tools in **C# and Python**. I like the small interaction problems that show up in everyday use, like keeping a click on target when a phone rotates or making a window animation reverse cleanly halfway through.
+## 👋 About me
 
-## Selected work
+I'm **Pritam Dev**. I build Windows tools that make my desktop and phone easier to use together.
+
+The bugs I enjoy fixing are the ones you can feel. A mouse click lands a little off after rotating the screen. A dock icon jumps when you change direction. I like tracing those problems back to the code and writing a test that catches them next time.
+
+## 💻 Tech stack
+
+**Languages and scripting**
+
+![C#](assets/stack/csharp.svg) ![Python](assets/stack/python.svg) ![Java](assets/stack/java.svg) ![PowerShell](assets/stack/powershell.svg) ![Windows Batch](assets/stack/batch.svg)
+
+**Frameworks and tools**
+
+![.NET](assets/stack/dotnet.svg) ![WPF](assets/stack/wpf.svg) ![WinForms](assets/stack/forms.svg) ![Win32](assets/stack/win32.svg) ![Git](assets/stack/git.svg)
+
+## 📊 GitHub stats
+
+![Project stats and language breakdown for GlassDock and iPhone Connect](assets/project-stats.svg)
+
+<sub>Based on the published [GlassDock](https://github.com/pritam-2114/GlassDock/tree/0dadd1c) and [iPhone Connect](https://github.com/pritam-2114/iPhone-Connect/tree/661fa98) snapshots. Language percentages include upstream code and measure bytes across both forks.</sub>
+
+## 🛠️ Selected work
 
 ### [GlassDock](https://github.com/pritam-2114/GlassDock) · C# / WPF / Win32
 
-A desktop shell based on OpenDock. I worked on dock magnification, tray menus, window transitions and live glass edges. One of my favorite fixes came from a few pixels sticking out of the media player during expansion. I wrote a test that checks the corners while the panel is moving.
+I adapted OpenDock to improve dock magnification, tray menus and window transitions. When the media player briefly grew square corners, I added a test that checks the pixels outside the curve during expansion and reversal.
 
 [Dock motion](https://github.com/pritam-2114/GlassDock/blob/desktop/src/DockMotion.cs) · [Reflection rendering](https://github.com/pritam-2114/GlassDock/blob/desktop/src/GlassRim.cs) · [Corner regression test](https://github.com/pritam-2114/GlassDock/blob/desktop/CheckIsland.cs)
 

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="85" height="34" viewBox="0 0 85 34">
+  <title>.NET</title>
+  <rect width="85" height="34" rx="5" fill="#5034a8"/>
+  <path d="M9 22Q16 2 19 15T29 9M9 18Q16 6 19 18T29 13" fill="none" stroke="white" stroke-width="1.8"/>
+  <text x="55.0" y="21.4" text-anchor="middle" fill="white" font-family="Segoe UI,Arial,sans-serif" font-size="12.5" letter-spacing=".85" font-weight="700">.NET</text>
+</svg>

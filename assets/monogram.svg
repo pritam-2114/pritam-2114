@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" width="512" height="512">
+  <title>Pritam Dev</title>
+  <defs>
+    <radialGradient id="sky" cx=".35" cy=".21" r=".88">
+      <stop stop-color="#143d64"/><stop offset=".7" stop-color="#091733"/><stop offset="1" stop-color="#030b20"/>
+    </radialGradient>
+    <linearGradient id="loop" x1=".14" y1=".08" x2=".84" y2=".96">
+      <stop stop-color="#b8fff4"/><stop offset=".32" stop-color="#48f0ee"/><stop offset=".61" stop-color="#42bafa"/><stop offset="1" stop-color="#6461f6"/>
+    </linearGradient>
+    <linearGradient id="tail" x1=".1" y1=".95" x2=".83" y2="0">
+      <stop stop-color="#987bff"/><stop offset=".31" stop-color="#6265ff"/><stop offset=".75" stop-color="#2383ee"/><stop offset="1" stop-color="#1452b5"/>
+    </linearGradient>
+    <linearGradient id="fold" x2=".8" y2=".35"><stop stop-color="#192391"/><stop offset="1" stop-color="#5862f2"/></linearGradient>
+    <linearGradient id="glint" x2=".4" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <path id="star" d="M0 -25 Q3 -3 23 0 Q3 3 0 25 Q-3 3 -23 0 Q-3 -3 0 -25Z"/>
+  </defs>
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <g fill="none" stroke="#5394f6" stroke-width="1.6" opacity=".21" transform="rotate(-34 256 256)">
+    <ellipse cx="256" cy="256" rx="262" ry="130"/><ellipse cx="256" cy="256" rx="293" ry="144"/>
+  </g>
+  <g transform="translate(11 0) skewX(-7)">
+    <path fill="#020a22" opacity=".7" d="M170 411V149Q170 111 205 111H305C453 111 451 323 301 323H250L249 361Z" transform="translate(1 13)"/>
+    <path fill="url(#tail)" d="M166 415V216Q166 152 224 152H245V197V342Q245 363 224 376Z"/>
+    <path fill="url(#fold)" d="M166 297Q185 255 245 240V326L206 327Q182 327 166 357Z"/>
+    <path fill="url(#loop)" d="M166 240V141Q166 102 209 102H300C450 102 450 315 299 315H218Q181 315 166 350V309Q166 245 229 245H301C351 245 351 171 300 171H241Q186 171 166 240Z"/>
+    <path fill="url(#glint)" opacity=".94" d="M166 216V140Q166 102 209 102H300Q404 102 411 203Q398 110 296 110H211Q173 110 173 147Z"/>
+    <path fill="#cefbff" opacity=".65" d="M166 325V308Q166 245 229 245H301Q326 245 334 219Q330 251 299 251H230Q167 251 166 325Z"/>
+    <path fill="#c2baff" opacity=".6" d="M166 415V351Q168 336 183 326Q171 339 171 359V404L218 380Z"/>
+  </g>
+  <g fill="#b6fffa"><use xlink:href="#star" transform="translate(107 167) scale(.73)"/><use xlink:href="#star" transform="translate(360 355) scale(1.06)"/></g>
+  <circle cx="386" cy="333" r="4" fill="#6cbbff"/><circle cx="119" cy="140" r="3" fill="#6cbbff"/>
+</svg>

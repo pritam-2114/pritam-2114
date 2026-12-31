@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="34" viewBox="0 0 132 34">
+  <title>WinForms</title>
+  <rect width="132" height="34" rx="5" fill="#286690"/>
+  <rect x="9" y="9" width="19" height="15" rx="2" fill="none" stroke="white" stroke-width="1.7"/><path d="M10 13h17M16 13v11" fill="none" stroke="white" stroke-width="1.5"/>
+  <text x="78.5" y="21.4" text-anchor="middle" fill="white" font-family="Segoe UI,Arial,sans-serif" font-size="12.5" letter-spacing=".85" font-weight="700">WINFORMS</text>
+</svg>

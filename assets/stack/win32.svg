@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="34" viewBox="0 0 96 34">
+  <title>Win32</title>
+  <rect width="96" height="34" rx="5" fill="#176773"/>
+  <path d="m15 10-6 7 6 7m7-14 6 7-6 7M20 8l-3 18" fill="none" stroke="white" stroke-width="1.9"/>
+  <text x="60.5" y="21.4" text-anchor="middle" fill="white" font-family="Segoe UI,Arial,sans-serif" font-size="12.5" letter-spacing=".85" font-weight="700">WIN32</text>
+</svg>
