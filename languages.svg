@@ -4,21 +4,21 @@
   <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#f0f5fa">
     <text x="23" y="33" font-size="17" font-weight="600" fill="#bda9ee">Languages</text>
     <text x="523" y="33" text-anchor="end" font-size="13" fill="#b0bcc9">Public code by size · includes forks</text>
-    <rect x="23.000" y="53" width="443.216" height="10" fill="#b29be5"/>
+    <rect x="23.000" y="53" width="439.667" height="10" fill="#b29be5"/>
     <circle cx="28" cy="90" r="5" fill="#b29be5"/>
     <text x="41" y="95">C#</text>
-    <text x="230" y="95" text-anchor="end" fill="#b0bcc9">88.6%</text>
-    <rect x="466.216" y="53" width="32.721" height="10" fill="#ebbc73"/>
+    <text x="230" y="95" text-anchor="end" fill="#b0bcc9">87.9%</text>
+    <rect x="462.667" y="53" width="38.579" height="10" fill="#ebbc73"/>
     <circle cx="308" cy="90" r="5" fill="#ebbc73"/>
     <text x="321" y="95">Python</text>
-    <text x="510" y="95" text-anchor="end" fill="#b0bcc9">6.5%</text>
-    <rect x="498.937" y="53" width="19.924" height="10" fill="#87b9ee"/>
+    <text x="510" y="95" text-anchor="end" fill="#b0bcc9">7.7%</text>
+    <rect x="501.246" y="53" width="18.198" height="10" fill="#87b9ee"/>
     <circle cx="28" cy="117" r="5" fill="#87b9ee"/>
     <text x="41" y="122">PowerShell</text>
-    <text x="230" y="122" text-anchor="end" fill="#b0bcc9">4.0%</text>
-    <rect x="518.862" y="53" width="4.138" height="10" fill="#86d6ae"/>
+    <text x="230" y="122" text-anchor="end" fill="#b0bcc9">3.6%</text>
+    <rect x="519.445" y="53" width="3.555" height="10" fill="#86d6ae"/>
     <circle cx="308" cy="117" r="5" fill="#86d6ae"/>
     <text x="321" y="122">Other</text>
-    <text x="510" y="122" text-anchor="end" fill="#b0bcc9">0.8%</text>
+    <text x="510" y="122" text-anchor="end" fill="#b0bcc9">0.7%</text>
   </g>
 </svg>
